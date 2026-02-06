@@ -1,0 +1,66 @@
+body {
+  background-color: #e0f7fa; /* soft aqua */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.main-title {
+  font-size: 3em;
+  color: #004d40;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+mark {
+  background-color: #ffeb3b; /* yellow highlight */
+  padding: 2px 4px;
+}
+
+pre {
+  display: inline;
+  font-family: monospace;
+  color: #d32f2f;
+}
+
+code {
+  color: #1976d2;
+  font-weight: bold;
+}
+
+abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+  color: #388e3c;
+}
+
+blockquote {
+  font-style: italic;
+  color: #555;
+}
+
+/* Sport-specific accents */
+.football h2 { color: #2e7d32; }
+.cricket h2 { color: #f57c00; }
+.basketball h2 { color: #d32f2f; }
+.volleyball h2 { color: #0288d1; }
+.hockey h2 { color: #6a1b9a; }
